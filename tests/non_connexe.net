@@ -1,0 +1,19 @@
+# Graphe non connexe
+# Teste le BFS par couleur et la centralité sur un graphe avec 2 composantes séparées.
+# Composante 1 (stations 1-3) : ligne Bleue
+# Composante 2 (stations 4-5) : ligne Verte
+# Aucun chemin n'existe entre les deux composantes.
+
+# Stations
+# id nom zone
+1 Nord 1
+2 Centre 1
+3 Sud 2
+4 Est 3
+5 Ouest 3
+
+# Liaisons
+# station1_id station2_id duree couleur
+1 2 4 Bleue
+2 3 6 Bleue
+4 5 5 Verte

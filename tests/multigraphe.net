@@ -1,0 +1,18 @@
+# Multigraphe
+# Teste que plusieurs liaisons (couleurs différentes) peuvent relier les mêmes stations.
+# La paire (1, 2) est reliée par deux lignes : Rouge et Bleue.
+
+# Stations
+# id nom zone
+1 Opera 1
+2 Republique 1
+3 Nation 2
+4 Bastille 2
+
+# Liaisons
+# station1_id station2_id duree couleur
+1 2 4 Rouge
+1 2 6 Bleue
+2 3 5 Rouge
+3 4 3 Verte
+1 4 12 Orange

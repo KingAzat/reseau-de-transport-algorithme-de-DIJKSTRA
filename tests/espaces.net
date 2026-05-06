@@ -1,0 +1,20 @@
+# Stations avec noms contenant des espaces
+# Teste le parseur de io_load_net : le nom est tout ce qui se trouve
+# entre l'identifiant et le dernier jeton (la zone).
+
+# Stations
+# id nom zone
+1 Gare Centrale 1
+2 Place de la Republique 1
+3 Parc du Cinquantenaire 2
+4 Aeroport International 4
+5 Marche du Midi 2
+
+# Liaisons
+# station1_id station2_id duree couleur
+1 2 6 Rouge
+2 3 8 Bleue
+3 4 20 Orange
+1 3 10 Verte
+2 5 5 Rouge
+4 5 18 Orange

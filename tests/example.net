@@ -1,0 +1,20 @@
+# Stations
+# id nom zone
+1 Gare Centrale 1
+2 Bellevue 2
+3 Parc Nord 1
+4 Universite 3
+5 Marche Central 2
+6 Aeroport 4
+
+# Liaisons
+# station1_id station2_id duree couleur
+1 2 5 Rouge
+1 3 3 Bleue
+2 3 7 Rouge
+2 4 10 Verte
+3 5 8 Bleue
+4 5 4 Verte
+4 6 15 Orange
+5 6 12 Orange
+1 4 20 Rouge
